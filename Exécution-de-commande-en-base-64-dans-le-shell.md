@@ -7,6 +7,7 @@ Cette règle sera levée lorsqu'une commande en base 64 sera exécutée dans le 
 ## Criticité
 
 Sur un DC : **MEDIUM**
+
 Sur une autre machine : **MEDIUM**
 
 ## Outils
