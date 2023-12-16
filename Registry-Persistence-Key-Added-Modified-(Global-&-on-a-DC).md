@@ -1,6 +1,6 @@
 # Registry Persistence Key Added / Modified (Global & on a DC)
 ## Description :
-
+Cette règle sera levée en cas d'ajout, renommage ou modification d'une clé de registre dans un chemin réputé comme pouvant être utilisé comme moyen de persistance pour un attaquant.
 ## Criticité
 Sur un DC : **HIGH**
 
