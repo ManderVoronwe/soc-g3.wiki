@@ -29,6 +29,8 @@ Un incident est clôturé une fois que le client a reçu son rapport d’investi
 # Sévérité des incidents: 
 **LOW :** Impact faible avec un préjudice limité pour le bon fonctionnement de l’entreprise
 
+
 **MEDIUM :** Impact modéré pouvant compromettre partiellement le bon fonctionnement de l’entreprise
+
 
 **HIGH :** Compromission avérée ayant un impact critique pouvant compromettre totalement le bon fonctionnement de l’entreprise
