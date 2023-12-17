@@ -3,15 +3,17 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 # Sévérité **High** :
 
 ## 1. Notification Immédiate :
-
-   - Dès la détection d'une anomalie critique, une équipe dédiée doit immédiatement informer le client par téléphone ou via une notification push dans l'interface.
+   - Sous 2h
+   - Dès la détection d'une anomalie critique, une équipe dédiée doit immédiatement informer le client par téléphone ou par mail.
 
    - Présentez brièvement l'anomalie détectée, son impact potentiel et l'action immédiate entreprise pour la gérer.
 
 
 ## 2. Information Détaillée :
+   - Sous 4h
    - Rédigez un rapport détaillé décrivant en profondeur l'anomalie, ses conséquences sur les systèmes ou services, et les mesures immédiates prises pour atténuer les risques.
    - Expliquez clairement comment l'anomalie peut affecter les opérations du client et les étapes en cours pour sa résolution.
+   - Réalisez une mise à MAJ du rapport d’investigation sous 72h.
 
 
 ## 3. Point de Contact Dédié :
@@ -19,11 +21,12 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
    - Assurez-vous que cette équipe dédiée reste disponible et communique activement avec le client jusqu'à la résolution complète de l'anomalie.
 
 
-# Sévérité **Medium **:
+# Sévérité **Medium**:
 
 ## 1. Notification Prioritaire :
+   - Sous 3h: 
 
-   - Envoyez une notification par e-mail ou dans l'interface avec une étiquette de priorité pour signaler l'anomalie majeure.
+   - Envoyez une notification par e-mail avec une étiquette de priorité pour signaler l'anomalie majeure.
 
    - Indiquez la nature de l'anomalie, ses impacts prévus et les efforts entrepris pour sa résolution.
 
@@ -35,7 +38,7 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 
 ## 3. Mises à Jour Régulières :
 
-   - Planifiez des mises à jour régulières, par exemple toutes les 4 heures, pour informer le client des progrès réalisés dans la résolution de l'anomalie.
+   - Planifiez des mises à jour régulières, toutes les 6 heures, pour informer le client des progrès réalisés dans la résolution de l'anomalie.
 
    - Soyez transparent sur les défis rencontrés et les nouvelles informations qui pourraient affecter le calendrier de résolution.
 
@@ -46,7 +49,7 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 
 ## 1. Notification Standard :
 
-   - Informez le client de l'anomalie par e-mail ou via l'interface, en spécifiant la nature de l'anomalie et les mesures en cours pour la résoudre.
+   - Informez le client de l'anomalie par e-mail, en spécifiant la nature de l'anomalie et les mesures en cours pour la résoudre.
 
    - Précisez que l'équipe surveille activement la situation.
 
