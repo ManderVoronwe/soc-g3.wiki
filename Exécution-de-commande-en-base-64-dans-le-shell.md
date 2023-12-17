@@ -19,7 +19,7 @@ Sur une autre machine : **MEDIUM**
 ## Règle
 
 
-Le but est de détecter une exécution de commande en base64 dans powershell.
+
 index=*
  source="WinEventLog:Security"
 "EventCode=4104" CommandLine="powershell.exe" 
@@ -51,3 +51,10 @@ Cette requête recherche les événements dans l'index spécifié (remplacez "vo
 EventCode=1 : correspond généralement à la création de processus sous Sysmon.
 EventCode=4688 : est associé à la création de processus sous les journaux d'événements de sécurité Windows.
 La requête affiche ensuite dans un tableau des informations telles que l'heure de l'événement (_time), le nom de l'ordinateur (Computer), le nom de l'utilisateur (User), la ligne de commande PowerShell (CommandLine) et éventuellement la ligne de commande parent (ParentCommandLine), ce qui peut être utile pour comprendre le contexte de l'exécution de la commande PowerShell encodée en base64.
+
+
+
+
+Sources : 
+https://research.splunk.com/endpoint/c4db14d9-7909-48b4-a054-aa14d89dbb19/
+https://systemweakness.com/powershell-empire-threat-hunting-with-splunk-bfabfaf1dd93
