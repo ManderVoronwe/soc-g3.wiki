@@ -34,7 +34,9 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
    - Incluez une estimation du temps nécessaire pour résoudre l'anomalie et les étapes prévues pour sa résolution.
 
 ## 3. Mises à Jour Régulières :
+
    - Planifiez des mises à jour régulières, par exemple toutes les 4 heures, pour informer le client des progrès réalisés dans la résolution de l'anomalie.
+
    - Soyez transparent sur les défis rencontrés et les nouvelles informations qui pourraient affecter le calendrier de résolution.
 
 
@@ -43,14 +45,19 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 
 
 ## 1. Notification Standard :
+
    - Informez le client de l'anomalie par e-mail ou via l'interface, en spécifiant la nature de l'anomalie et les mesures en cours pour la résoudre.
+
    - Précisez que l'équipe surveille activement la situation.
 
 ## 2. Statut de la Résolution :
+
    - Fournissez des mises à jour périodiques sur l'état de résolution, peut-être une fois par jour, pour maintenir le client informé des progrès réalisés.
+
    - Indiquez une estimation du moment où l'anomalie mineure devrait être résolue.
 
 ## 3. FAQ ou Documentation :
+
    - Si possible, fournissez des ressources supplémentaires telles qu'une FAQ ou une documentation pour aider le client à gérer temporairement l'anomalie.
 
 
@@ -59,16 +66,21 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 
 
 ## 1. Confirmations de Résolution :
+
    - Une fois l'anomalie résolue, envoyez une notification de confirmation au client, indiquant que l'anomalie a été corrigée avec succès.
+
    - Donnez une brève explication sur la manière dont l'anomalie a été résolue.
 
 
 ## 2. Sondage de Satisfaction :
+
    - Envoyez un sondage de satisfaction pour recueillir les commentaires du client sur la gestion de l'anomalie.
+
    - Utilisez ces retours pour améliorer les processus et la qualité des communications futures.
 
 
 ### 3. Documentation Post-Résolution :
+
    - Mettez à jour la documentation interne et la base de connaissances avec des détails sur la manière dont l'anomalie a été résolue pour référence future, si applicable.
 
 
