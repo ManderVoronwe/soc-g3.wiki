@@ -30,5 +30,7 @@ Account_Name!="ANONYMOUS LOGON" : Exclut les événements d'ouverture de session
 Cette recherche vous fournira les informations telles que l'heure (_time), le nom du compte créé (New_Account_Name), le nom du compte à l'origine de la création (Account_Name), l'utilisateur source (src_user) et l'hôte concerné (host).
 
 
-
+Source : 
+https://community.splunk.com/t5/Splunk-Search/How-to-create-a-search-for-Account-Creation-Event-ID-4720/m-p/535509
+https://community.splunk.com/t5/Splunk-Search/How-to-serach-for-Windows-Server-created-and-enabled-accounts-of/m-p/342371
 
