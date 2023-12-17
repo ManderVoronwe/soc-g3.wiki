@@ -22,11 +22,15 @@ _Ces étapes détaillées doivent aider à établir des lignes directrices solid
 # Sévérité **Medium **:
 
 ## 1. Notification Prioritaire :
+
    - Envoyez une notification par e-mail ou dans l'interface avec une étiquette de priorité pour signaler l'anomalie majeure.
+
    - Indiquez la nature de l'anomalie, ses impacts prévus et les efforts entrepris pour sa résolution.
 
 ## 2. Rapport d'Incident :
+
    - Produisez un rapport d'incident plus détaillé par écrit, expliquant en profondeur l'anomalie, ses conséquences et les mesures correctives actuelles.
+
    - Incluez une estimation du temps nécessaire pour résoudre l'anomalie et les étapes prévues pour sa résolution.
 
 ## 3. Mises à Jour Régulières :
