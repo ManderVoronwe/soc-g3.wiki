@@ -29,3 +29,7 @@ index=* source="WinEventLog:Sysmon" "EventCode=3"
 | table _time Computer User dest_ip
 
 Cette requête nous aide à identifier non seulement quand quelqu'un peut utiliser PowerShell pour télécharger/uploader des fichiers. Cette requête suivante peut être utilisée pour rechercher tout événement ID 3, l'image étant définie sur powershell.exe et l'adresse IP de destination
+
+Sources:
+https://www.techtarget.com/searchwindowsserver/tutorial/Query-event-logs-with-PowerShell-to-find-malicious-activity
+https://systemweakness.com/powershell-empire-threat-hunting-with-splunk-bfabfaf1dd93
