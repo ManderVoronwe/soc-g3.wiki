@@ -10,8 +10,6 @@ Cette règle détecte si un attaquant a scanné un grand nombre de ports et d'ad
 
 Suricata
 
-# Faux positifs
-
 # Règle SPL
 
 ```
