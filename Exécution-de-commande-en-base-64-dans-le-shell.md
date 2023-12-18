@@ -46,7 +46,7 @@ index=* (source="WinEventLog:Sysmon" OR source="WinEventLog:Security") ("EventCo
 | table _time Computer User CommandLine ParentCommandLine
 
 
-Cette requête recherche les événements dans l'index spécifié (remplacez "votre_index" par le nom de votre index) pour les journaux d'événements Windows ou Sysmon. Elle se concentre sur les événements associés à l'exécution de PowerShell (Image="*\\powershell.exe") et filtre les commandes PowerShell utilisant des motifs associés à l'exécution de commandes encodées en base64 (cmdline="*-EncodedCommand *" ou cmdline="*-enc *" ou cmdline="*-e *").
+Cette requête recherche les événements pour les journaux d'événements Windows ou Sysmon. Elle se concentre sur les événements associés à l'exécution de PowerShell (Image="*\\powershell.exe") et filtre les commandes PowerShell utilisant des motifs associés à l'exécution de commandes encodées en base64 (cmdline="*-EncodedCommand *" ou cmdline="*-enc *" ou cmdline="*-e *").
 
 EventCode=1 : correspond généralement à la création de processus sous Sysmon.
 EventCode=4688 : est associé à la création de processus sous les journaux d'événements de sécurité Windows.
