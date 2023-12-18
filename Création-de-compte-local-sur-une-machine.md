@@ -22,7 +22,7 @@ Création légitime d'un compte local sur une machine
 
 Comme indiqué dans le titre, le but ici est de détecter lorsqu'un compte local est créé sur une machine.
 
-`sourcetype="WinEventLog:Security" EventCode=4720 Account_Name!="*$" Account_Name!="ANONYMOUS LOGON" | table _time, Account_Name, New_Account_Name, src_user, host`
+`index=* source="WinEventLog:Security" EventCode=4720 Account_Name!="*$" Account_Name!="ANONYMOUS LOGON" | table _time, Account_Name, New_Account_Name, src_user, host`
 
 Explication de la recherche :
 
