@@ -20,16 +20,16 @@ Sur une autre machine : **MEDIUM**
 
 
 
-index=*
- source="WinEventLog:Security"
-"EventCode=4104" CommandLine="powershell.exe" 
-| regex CommandLine="powershell.exe\s(?:-encodedCommand\s([A-Za-z0-9+/=]+))"  : ici on utilise des événements associés au processus PowerShell et une expression régulière (regex) pour extraire les commandes encodées en base64 à partir de l'argument -encodedCommand de PowerShel
+`index=*`
+ `source="WinEventLog:Security"`
+`"EventCode=4104" CommandLine="powershell.exe" `
+`| regex CommandLine="powershell.exe\s(?:-encodedCommand\s([A-Za-z0-9+/=]+))" ` : ici on utilise des événements associés au processus PowerShell et une expression régulière (regex) pour extraire les commandes encodées en base64 à partir de l'argument -encodedCommand de PowerShel
 
 
 _________________________________________________________________________________________________________
-index=* source="WinEventLog:Sysmon" "EventCode=1" 
-| search Image="*\\powershell.exe" (cmdline="* -NoP -sta -NonI -W Hidden -Enc*" OR cmdline="* -noP -sta -w 1 -enc *" OR cmdline="* -NoP -NonI -W Hidden -enc *" OR cmdline="* -noP -sta -w 1 -enc *" OR cmdline="* -enc  SQB *" OR cmdline="* -nop -exec bypass -EncodedCommand *") 
-| table _time Computer User cmdline
+`index=* source="WinEventLog:Sysmon" "EventCode=1" `
+`| search Image="*\\powershell.exe" (cmdline="* -NoP -sta -NonI -W Hidden -Enc*" OR cmdline="* -noP -sta -w 1 -enc *" OR cmdline="* -NoP -NonI -W Hidden -enc *" OR cmdline="* -noP -sta -w 1 -enc *" OR cmdline="* -enc  SQB *" OR cmdline="* -nop -exec bypass -EncodedCommand *") `
+`| table _time Computer User cmdline`
 
 Cette requête vise à identifier les événements Sysmon associés à l'exécution de PowerShell avec l'ID d'événements Sysmon 1 lié à la création de processus.
 Cette requête:
@@ -40,10 +40,10 @@ _Produit les paramètres cmdline dans un tableau, y compris l'heure, l'ordinateu
 
 ______________________________________________________________________________________________________________
 
-index=* (source="WinEventLog:Sysmon" OR source="WinEventLog:Security") ("EventCode=1" OR "EventCode=4688")
-    Image="*\\powershell.exe" 
-    (cmdline="*-EncodedCommand *" OR cmdline="*-enc *" OR cmdline="*-e *")
-| table _time Computer User CommandLine ParentCommandLine
+`index=* (source="WinEventLog:Sysmon" OR source="WinEventLog:Security") ("EventCode=1" OR "EventCode=4688")`
+    `Image="*\\powershell.exe" `
+    `(cmdline="*-EncodedCommand *" OR cmdline="*-enc *" OR cmdline="*-e *")`
+`| table _time Computer User CommandLine ParentCommandLine`
 
 
 Cette requête recherche les événements pour les journaux d'événements Windows ou Sysmon. Elle se concentre sur les événements associés à l'exécution de PowerShell (Image="*\\powershell.exe") et filtre les commandes PowerShell utilisant des motifs associés à l'exécution de commandes encodées en base64 (cmdline="*-EncodedCommand *" ou cmdline="*-enc *" ou cmdline="*-e *").
