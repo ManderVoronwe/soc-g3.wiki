@@ -16,8 +16,6 @@ Journaux Windows : Security
 ## Faux positifs
 Création légitime d'un compte local sur une machine
 
-## Techniques
-
 ## Règle
 
 Comme indiqué dans le titre, le but ici est de détecter lorsqu'un compte local est créé sur une machine.
