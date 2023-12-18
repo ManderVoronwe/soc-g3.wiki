@@ -8,8 +8,6 @@ Cette règle sera levée en cas de suppression d'une volume shadow copy à l'aid
 Sysmon / Windows Event Log Security
 ## Faux positifs
 Action légitime de la part d'un admin
-## Techniques
-
 
 ## Règle
 ```
