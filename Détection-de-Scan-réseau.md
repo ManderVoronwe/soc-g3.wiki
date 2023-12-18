@@ -6,6 +6,12 @@ Cette règle détecte si un attaquant a scanné un grand nombre de ports et d'ad
 
 Medium
 
+# Outils
+
+Suricata
+
+# Faux positifs
+
 # Règle SPL
 
 index=suricata | stats dc(dest_port) as num_dest_port dc(dest_ip) as num_dest_ip by src_ip 
