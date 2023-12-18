@@ -7,7 +7,11 @@ Cette règle détecte les tentatives de brute force sur les comptes.
 Si brute force sur compte admin: High
 Sinon : Medium
 
-#Règle SPL
+# Outils
+
+
+
+# Règle SPL
 
 Compte admin:
 
@@ -31,5 +35,7 @@ earliest(_time) as FirstAttempt latest(_time) as LatestAttempt by Account_Name
 
 # Explication
 
+Cette recherche Splunk analyse les journaux d'événements Windows pour détecter des comportements d'authentification suspects. Elle regroupe les événements par compte utilisateur, compte le nombre d'essais, de succès et d'échecs d'authentification, puis filtre les résultats pour inclure uniquement les comptes ayant au moins 5 essais, 5 échecs et au moins 1 succès d'authentification au cours d'une période de 10 minutes. Les résultats incluent le moment de la première et de la dernière tentative d'authentification pour chaque compte.
+Pour les comptes administrateurs nous avons mis directement les 3 comptes des administrateurs 
 
 
