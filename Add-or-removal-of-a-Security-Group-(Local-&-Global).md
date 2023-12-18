@@ -5,7 +5,7 @@ La règle crée une alerte à chaque fois qu'un compte est ajouté ou supprimé 
 
 # Criticité
 
-HIGH
+**HIGH**
 
 # Règle SPL
 
