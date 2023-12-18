@@ -17,8 +17,8 @@ Action légitime d'un administrateur
 # **Techniques**
 
 index=* ((Image="*powershell.exe" OR Image="*pwsh.exe")
- AND ProcessCommandLine="*-Elevated*")
- AND (ProcessCreationUid=0x0 OR ProcessCreationUid=0x1)) host=DC01
+AND ProcessCommandLine="-Elevated")
+AND (ProcessCreationUid=0x0 OR ProcessCreationUid=0x1) host=DC01
 
 # **Explication**
 
