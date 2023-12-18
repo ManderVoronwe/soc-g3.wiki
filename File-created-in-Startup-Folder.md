@@ -8,8 +8,6 @@ Sysmon
 ## Faux positifs
 Lancement de logiciels légitimes au démarrage mis en place à l'installation d'un programme
 
-## Techniques
-
 
 ## Règle
 ```
