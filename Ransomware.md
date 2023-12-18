@@ -5,6 +5,14 @@ Cette règle sera levée si un rasomware se produit. Le ransomware est détecté
 
 HIGH
 
+# Outils 
+
+Sysmon
+
+# Faux positifs
+
+Action légitime de la part d'un admin
+
 # Règle SPL
 
 index=* sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=23
