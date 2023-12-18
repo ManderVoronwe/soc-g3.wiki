@@ -1,4 +1,4 @@
-# Registry Persistence Key Added / Modified (Global & on a DC)
+# Planned Task added (Global & on a DC)
 ## Description :
 Cette règle sera levée en cas d'ajout d'une tâche planifiée sur les machines Windows.
 ## Criticité
@@ -15,10 +15,10 @@ Tâche planifiée légitime
 ## Règle
 ```
 #SUR UN DC :
-source="WinEventLog:Security" EventCode=4698 ComputerName="DC01.reynholm.inc"
+`index=* source="WinEventLog:Security" EventCode=4698 ComputerName="DC01.reynholm.inc"`
 
 #PAS SUR UN DC :
-source="WinEventLog:Security" EventCode=4698 ComputerName!="DC01.reynholm.inc"
+`index=* source="WinEventLog:Security" EventCode=4698 ComputerName!="DC01.reynholm.inc"`
 
 ```
 
