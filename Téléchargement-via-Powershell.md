@@ -13,8 +13,6 @@ Sur une autre machine : **MEDIUM**
 ## Outils
 Sysmon
 
-## Faux positifs
-
 ## Règle
 
 Le but ici est de détecter un téléchargement initié dans powershell.
