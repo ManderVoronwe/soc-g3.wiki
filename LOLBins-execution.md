@@ -4,7 +4,7 @@ Cette règle sera levée en cas d'exécution d'un LOLBin.
 
 # **Criticité**
 
-HIGH
+**HIGH**
 
 # **Outils**
 
