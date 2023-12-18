@@ -18,7 +18,7 @@ Action légitime d'un administrateur
 
 index=* ((Image="*powershell.exe" OR Image="*pwsh.exe")
  AND ProcessCommandLine="*-Elevated*")
- AND (ProcessCreationUid=0x0 OR ProcessCreationUid=0x1))
+ AND (ProcessCreationUid=0x0 OR ProcessCreationUid=0x1)) ComputerName="DC01.reynholm.inc"
 
 # **Explication**
 
