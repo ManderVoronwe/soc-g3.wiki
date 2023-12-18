@@ -4,7 +4,7 @@ Cette règle sera levée en cas d'exécution d'une commande PowerShell en tant q
 
 # **Criticité**
 
-HIGH
+**HIGH**
 
 # **Outils**
 
@@ -15,11 +15,13 @@ Sysmon
 Action légitime d'un administrateur
 
 # **Techniques**
+```
 
 index=* ((Image="*powershell.exe" OR Image="*pwsh.exe")
 AND ProcessCommandLine="-Elevated")
 AND (ProcessCreationUid=0x0 OR ProcessCreationUid=0x1) host=DC01
 
+```
 # **Explication**
 
 Cette règle utilise les critères suivants pour détecter l'exécution d'une commande PowerShell en tant qu'administrateur sur le DC :
