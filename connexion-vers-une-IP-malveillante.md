@@ -18,9 +18,9 @@ Puis créé une règle lookup qui nous permet de réaliser des action sur cette 
 `| lookup malicious-ip.csv dest_ip output dest_ip` recherche dans le csv  
 `| table Événement ` affichage du log si l'ip existe  
 ***
-a copier :  
-`index=* sourcetype=suricata `  
-`| lookup malicious-ip.csv dest_ip output dest_ip`  
-`| table Événement `
+A copier :  
+```index=* sourcetype=suricata   
+| lookup malicious-ip.csv dest_ip output dest_ip 
+| table Événement ```
 
 
