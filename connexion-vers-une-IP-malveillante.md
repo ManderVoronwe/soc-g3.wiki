@@ -1,10 +1,10 @@
 # Malicious ip detection 
 ## Description
-Cette règle sera levée par la présence dans les log kibana d'un échange aillant pour destination une ip identifier comme malveillante
+Cette règle sera levée par la présence dans les log Suricata d'un échange aillant pour destination une ip identifier comme malveillante
 ## Criticité
 **HIGH**
 ## Outils
-log kibana
+log Suricata 
 ## Faux positifs
 les IP sont des élément changeant rapidement et des serveur partagé risque d'apparaitre en dans la liste 
 ## Techniques
