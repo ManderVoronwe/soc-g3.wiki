@@ -20,10 +20,11 @@ Sysmon
 ## Règle
 
 Le but ici est de détecter un téléchargement initié dans powershell.
-
+```
 index=* source="WinEventLog:Sysmon" "EventCode=3"
 | search Image="*\powershell.exe"
 | table _time Computer User dest_ip
+```
 
 Cette requête nous aide à identifier non seulement quand quelqu'un peut utiliser PowerShell pour télécharger/uploader des fichiers. Cette requête suivante peut être utilisée pour rechercher tout événement ID 3, l'image étant définie sur powershell.exe et l'adresse IP de destination
 
