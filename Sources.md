@@ -14,6 +14,8 @@ https://community.splunk.com/t5/Splunk-Search/How-to-serach-for-Windows-Server-c
 
 https://research.splunk.com/endpoint/b25f6f62-0712-43c1-b203-083231ffd97d/#:~:text=When%20a%20new%20account%20is,security%2Denabled%20global%20group).
 
+https://lantern.splunk.com/Splunk_Platform/UCE/Security/Threat_Hunting/Detecting_a_ransomware_attack/High_file_deletion_frequency
+
 https://research.splunk.com/endpoint/c4db14d9-7909-48b4-a054-aa14d89dbb19/ 
 
 https://systemweakness.com/powershell-empire-threat-hunting-with-splunk-bfabfaf1dd93
