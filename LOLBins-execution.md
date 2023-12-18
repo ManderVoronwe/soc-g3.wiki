@@ -41,4 +41,4 @@ CommandLine: cmd.exe -p calc.exe
 # **Remarques**
 
 * La liste des LOLBins à surveiller peut être mise à jour régulièrement pour inclure de nouveaux programmes malveillants.
-* Il est important de tester la règle sur un environnement de test pour identifier les faux positifs potentiels.
+Liste : https://lolbas-project.github.io/
