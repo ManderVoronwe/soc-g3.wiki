@@ -16,8 +16,10 @@ Action légitime de la part d'un utilisateur ou d'un administrateur
 
 # **Règle**
 
-```index=* ((Image="*cmd.exe" OR Image="*PowerShell.exe" OR Image="*regsvr32.exe" OR Image="*msbuild.exe" OR Image="*certutil.exe" OR Image="*wmic.exe" OR Image="*netsh.exe")
- AND ProcessCommandLine="*-p*"))```
+```
+index=* ((Image="*cmd.exe" OR Image="*PowerShell.exe" OR Image="*regsvr32.exe" OR Image="*msbuild.exe" OR Image="*certutil.exe" OR Image="*wmic.exe" OR Image="*netsh.exe")
+ AND ProcessCommandLine="*-p*"))
+```
 
 
 Cette règle utilise les critères suivants pour détecter l'exécution de LOLBins :
