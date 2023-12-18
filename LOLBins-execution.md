@@ -38,15 +38,6 @@ Image: C:\Windows\System32\cmd.exe
 CommandLine: cmd.exe -p calc.exe
 ```
 
-Cette règle peut être améliorée en ajoutant des critères supplémentaires pour réduire le nombre de faux positifs. Par exemple, vous pouvez ajouter les critères suivants :
-
-* Le processus est créé par un utilisateur non-administrateur.
-* Le processus est créé à partir d'une source non-réputée.
-
-# **Conclusion**
-
-Cette règle peut être utilisée pour détecter l'exécution de LOLBins, des programmes légitimes qui sont souvent utilisés par les attaquants pour exécuter des programmes malveillants. La règle peut être améliorée en ajoutant des critères supplémentaires pour réduire le nombre de faux positifs.
-
 # **Remarques**
 
 * La liste des LOLBins à surveiller peut être mise à jour régulièrement pour inclure de nouveaux programmes malveillants.
