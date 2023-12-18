@@ -16,15 +16,13 @@ Action légitime de la part d'un utilisateur ou d'un administrateur
 
 # **Techniques**
 
-index=* ((Image="*mimikatz.exe" OR Image="*mimikatz.dll")
- AND ProcessCommandLine="*lsadump*"))
+index=* source="WinEventLog:Sysmon" CommandLine="*mimikatz*" OR CommandLine="*sekurlsa*" OR Image="*mimikatz*" OR Image="*sekurlsa*" OR Image="*lsass.exe*"
 
 # **Explication**
 
 Cette règle utilise les critères suivants pour détecter l'exécution de mimikatz :
 
 * L'image du processus est "mimikatz.exe" ou "mimikatz.dll".
-* La ligne de commande du processus contient l'argument "lsadump".
 
 L'argument "lsadump" est utilisé par mimikatz pour extraire des informations d'authentification de l'ordinateur.
 
