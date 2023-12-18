@@ -20,7 +20,7 @@ Sur une autre machine : **MEDIUM**
 
 Le but ici est de détecter un téléchargement initié dans powershell.
 
-source="WinEventLog:Security"  :ici on spécifie le sourcetype
+index=* source="WinEventLog:Security"  :ici on spécifie le sourcetype
 EventCode=4104 CommandLine="powershell.exe" : ici on renseigne l'event code correspondant en spécifiant que l'on cherche un origine dans powershell
 | rex field=CommandLine "Invoke-WebRequest\s(?:-Uri\s(?\S+)\s)" : ici on utilise une expression régulière (rex) pour extraire l'URI (Uri) à partir de la commande Invoke-WebRequest
 
