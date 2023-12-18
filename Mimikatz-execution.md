@@ -1,25 +1,25 @@
-**Description**
+# **Description**
 
 Cette règle sera levée en cas d'exécution de mimikatz.
 
-**Criticité**
+# **Criticité**
 
 HIGH
 
-**Outils**
+# **Outils**
 
 Sysmon
 
-**Faux positifs**
+# **Faux positifs**
 
 Action légitime de la part d'un utilisateur ou d'un administrateur
 
-**Techniques**
+# **Techniques**
 
 index=* ((Image="*mimikatz.exe" OR Image="*mimikatz.dll")
  AND ProcessCommandLine="*lsadump*"))
 
-**Explication**
+# **Explication**
 
 Cette règle utilise les critères suivants pour détecter l'exécution de mimikatz :
 
@@ -28,7 +28,7 @@ Cette règle utilise les critères suivants pour détecter l'exécution de mimik
 
 L'argument "lsadump" est utilisé par mimikatz pour extraire des informations d'authentification de l'ordinateur.
 
-**Exemple d'événement déclenchant la règle**
+# **Exemple d'événement déclenchant la règle**
 
 ```
 [Sysmon]
