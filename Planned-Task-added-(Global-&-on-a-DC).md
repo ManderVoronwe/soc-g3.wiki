@@ -14,11 +14,11 @@ Tâche planifiée légitime
 
 ## Règle
 
-#SUR UN DC :
+### SUR UN DC :
 
 `index=* source="WinEventLog:Security" EventCode=4698 ComputerName="DC01.reynholm.inc"`
 
-#PAS SUR UN DC :
+### PAS SUR UN DC :
 
 `index=* source="WinEventLog:Security" EventCode=4698 ComputerName!="DC01.reynholm.inc"`
 
