@@ -23,7 +23,7 @@ Sur une autre machine : **MEDIUM**
 index=*
  source="WinEventLog:Security"
 "EventCode=4104" CommandLine="powershell.exe" 
-| regex CommandLine="powershell.exe\s(?:-encodedCommand\s(?<EncodedCommand>[A-Za-z0-9+/=]+))"  : ici on utilise des événements associés au processus PowerShell et une expression régulière (regex) pour extraire les commandes encodées en base64 à partir de l'argument -encodedCommand de PowerShel
+| regex CommandLine="powershell.exe\s(?:-encodedCommand\s([A-Za-z0-9+/=]+))"  : ici on utilise des événements associés au processus PowerShell et une expression régulière (regex) pour extraire les commandes encodées en base64 à partir de l'argument -encodedCommand de PowerShel
 
 
 _________________________________________________________________________________________________________
