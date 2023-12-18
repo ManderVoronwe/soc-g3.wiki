@@ -10,3 +10,5 @@ HIGH
 # Règle SPL
 
 index=* category="Sensitive Privilege Use" source="WinEventLog:Security" (EventCode=4720 OR EventCode=4726)
+
+index=* source="WinEventLog:Security" EventCode=4732 Group_Name=Administrators)
