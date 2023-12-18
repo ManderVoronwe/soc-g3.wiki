@@ -15,8 +15,6 @@ Sysmon
 
 ## Faux positifs
 
-## Techniques
-
 ## Règle
 
 Le but ici est de détecter un téléchargement initié dans powershell.
