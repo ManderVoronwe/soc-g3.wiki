@@ -4,7 +4,7 @@ Cette règle sera levée en cas d'exécution de mimikatz.
 
 # **Criticité**
 
-HIGH
+**HIGH**
 
 # **Outils**
 
@@ -16,7 +16,7 @@ Action légitime de la part d'un utilisateur ou d'un administrateur
 
 # **Techniques**
 
-index=* source="WinEventLog:Sysmon" CommandLine="\*mimikatz*" OR CommandLine="\*sekurlsa*" OR Image="\*mimikatz*" OR Image="\*sekurlsa*" OR Image="\*lsass.exe*"
+`index=* source="WinEventLog:Sysmon" CommandLine="\*mimikatz*" OR CommandLine="\*sekurlsa*" OR Image="\*mimikatz*" OR Image="\*sekurlsa*" OR Image="\*lsass.exe*"`
 
 # **Explication**
 
