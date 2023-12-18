@@ -9,8 +9,6 @@ Sur une autre machine : **MEDIUM**
 Sysmon
 ## Faux positifs
 Mise à jour / lancement de logiciels légitimes au démarrage mis en place à l'installation
-## Techniques
-
 
 ## Règle
 ```
