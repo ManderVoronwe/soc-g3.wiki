@@ -11,8 +11,10 @@ Sur un DC : **MEDIUM**
 Sur une autre machine : **MEDIUM**
 
 ## Outils
+Journaux Windows : Security
 
 ## Faux positifs
+Création légitime d'un compte local sur une machine
 
 ## Techniques
 
@@ -20,7 +22,8 @@ Sur une autre machine : **MEDIUM**
 
 Comme indiqué dans le titre, le but ici est de détecter lorsqu'un compte local est créé sur une machine.
 
-sourcetype="WinEventLog:Security" EventCode=4720 Account_Name!="*$" Account_Name!="ANONYMOUS LOGON" | table _time, Account_Name, New_Account_Name, src_user, host
+`sourcetype="WinEventLog:Security" EventCode=4720 Account_Name!="*$" Account_Name!="ANONYMOUS LOGON" | table _time, Account_Name, New_Account_Name, src_user, host`
+
 Explication de la recherche :
 
 sourcetype="WinEventLog:Security" : Filtre les journaux d'événements de type "WinEventLog:Security".
@@ -36,7 +39,7 @@ https://community.splunk.com/t5/Splunk-Search/How-to-serach-for-Windows-Server-c
 
 
 _____________________________________________________________________________________________________________________________________
-index=* source="WinEventLog:Security" "EventCode=4720" OR (EventCode=4732 Group_Name=Administrators)
+`index=* source="WinEventLog:Security" "EventCode=4720" OR (EventCode=4732 Group_Name=Administrators)`
 
 
 source = "https://research.splunk.com/endpoint/b25f6f62-0712-43c1-b203-083231ffd97d/#:~:text=When%20a%20new%20account%20is,security%2Denabled%20global%20group)."
