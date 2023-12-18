@@ -7,7 +7,6 @@ Cette règle détecte les tentatives de brute force sur les comptes.
 Si brute force sur compte admin: High
 Sinon : Medium
 
-# Outils
 
 
 
