@@ -12,9 +12,7 @@ Sur une autre machine : **MEDIUM**
 
 ## Outils
 
-## Faux positifs
-
-## Techniques
+Sysmon et Journaux Windows : Security
 
 ## Règle
 ```
