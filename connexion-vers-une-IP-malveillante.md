@@ -2,7 +2,7 @@
 ## Description
 Cette règle sera levée par la présence dans les log kibana d'un échange aillant pour destination une ip identifier comme malveillante
 ## Criticité
-**MEDIUM**
+**HIGH**
 ## Outils
 log kibana
 ## Faux positifs
