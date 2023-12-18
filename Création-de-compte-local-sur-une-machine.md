@@ -36,11 +36,5 @@ Cette recherche vous fournira les informations telles que l'heure (_time), le no
 Source : 
 https://community.splunk.com/t5/Splunk-Search/How-to-create-a-search-for-Account-Creation-Event-ID-4720/m-p/535509
 https://community.splunk.com/t5/Splunk-Search/How-to-serach-for-Windows-Server-created-and-enabled-accounts-of/m-p/342371
-
-
-_____________________________________________________________________________________________________________________________________
-`index=* source="WinEventLog:Security" "EventCode=4720" OR (EventCode=4732 Group_Name=Administrators)`
-
-
-source = "https://research.splunk.com/endpoint/b25f6f62-0712-43c1-b203-083231ffd97d/#:~:text=When%20a%20new%20account%20is,security%2Denabled%20global%20group)."
+https://research.splunk.com/endpoint/b25f6f62-0712-43c1-b203-083231ffd97d/#:~:text=When%20a%20new%20account%20is,security%2Denabled%20global%20group).
 
