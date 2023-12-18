@@ -1,6 +1,5 @@
 # Detection : 
-Remontée d’événements de sécurité par les machines (journaux Windows, journaux Sysmon) ainsi que des équipements de détection réseau (NIDS Suricata) dans notre SIEM Splunk.
-Un outil de gestion d’incidents (IRIS) est utilisé afin de centraliser les informations liées à nos incidents.
+Remontée d’événements de sécurité par les machines (journaux Windows, journaux Sysmon) ainsi que des équipements de détection réseau (NIDS Suricata) dans notre SIEM Splunk.  Un outil de gestion d’incidents (IRIS) est utilisé afin de centraliser les informations liées à nos incidents.
 
 Des requêtes sont effectuées sur les indicateurs relevés (IPs, Hashs, hostnames…) pour contextualiser ce qu’il se passe
 
