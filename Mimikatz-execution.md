@@ -14,11 +14,10 @@ Sysmon
 
 Action légitime de la part d'un utilisateur ou d'un administrateur
 
-# **Techniques**
+# **Règle**
 
-`index=* source="WinEventLog:Sysmon" CommandLine="\*mimikatz*" OR CommandLine="\*sekurlsa*" OR Image="\*mimikatz*" OR Image="\*sekurlsa*" OR Image="\*lsass.exe*"`
+```index=* source="WinEventLog:Sysmon" CommandLine="\*mimikatz*" OR CommandLine="\*sekurlsa*" OR Image="\*mimikatz*" OR Image="\*sekurlsa*" OR Image="\*lsass.exe*"```
 
-# **Explication**
 
 Cette règle utilise les critères suivants pour détecter l'exécution de mimikatz :
 
