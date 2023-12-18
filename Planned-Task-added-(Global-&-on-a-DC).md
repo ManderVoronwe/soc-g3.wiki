@@ -7,10 +7,9 @@ Sur un DC : **HIGH**
 Sur une autre machine : **MEDIUM**
 ## Outils
 Sysmon
+
 ## Faux positifs
 Tâche planifiée légitime
-## Techniques
-
 
 ## Règle
 
